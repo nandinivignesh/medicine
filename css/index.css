@@ -1,0 +1,401 @@
+.search{
+    display: flex;
+    gap: 20px;
+    font-size: 30px;
+   margin-right: 100px;
+}
+.search a{
+   text-decoration: none;
+  color: white;
+ 
+}
+.search i{
+    margin-top: 10px;
+}
+.signbutton{
+    /* margin-top: 10px; */
+    border: none;
+    border-radius: 8px;
+    height: 35px;
+   
+   width: 150px;
+   
+    /* padding: 8px; */
+    background-color: #F63CB2;
+}
+
+.signbutton a{
+    color: black;
+    text-decoration: none;
+}
+#navMenu{
+    margin-right: 200px;
+   
+}
+#navMenu ul li{
+    margin: 30px;
+}
+.navbar{
+    background-color: #6bb33f;
+    color: white;
+}
+.banner img{
+    width: 100%;
+}
+.health{
+    margin: 50px;
+    display: flex;
+    gap: 300px;
+}
+@media(max-width:600px){
+    .health{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.safe ul{
+    display: flex;
+    gap: 19px;
+}
+.safe ul li{
+    margin-left: 10px;
+  
+}
+.head{
+    text-align: center;
+    margin-top: 30px;
+    margin: 50px;
+}
+.section1{
+    display: flex;
+    gap: 200px;
+    margin: 50px;
+}
+@media(max-width:600px){
+    .section1{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+#overall{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+#overall i{
+    margin-right: 300px;
+    font-size: 30px;
+}
+#des{
+    display: none;
+}
+#des1{
+    display: none;
+}
+#des2{
+    display: none;
+}
+#des3{
+    display: none;
+}
+.overall{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+.overall i{
+    margin-right: 300px;
+    font-size: 30px;
+}
+.acidity img{
+   border-radius: 50%;
+}
+.section2{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px;
+    background-color:#b0ff94;
+    padding-top: 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+@media(max-width:600px){
+    .section2{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.acidity a{
+    text-decoration: none;
+    color: black;
+}
+.head h3{
+    background-color: black;
+    color: white;
+    width:140px;
+    margin: auto;
+    border-radius: 7px;
+}
+.section3{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    gap: 40px;
+
+}
+.science p{
+    width: 50%;
+    margin-left: 120px;
+}
+@media(max-width:600px){
+    .section3{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.section4{
+    margin: 50px;
+}
+.box{
+    display: flex;
+    justify-content:space-evenly;
+    border: 2px solid;
+    text-align: center;
+}
+@media(max-width:600px){
+    .box{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.box2 img{
+    border-radius: 50%;
+    margin-bottom: 10px;
+    padding-top: 10px;
+}
+.box2{
+    border: 2px solid;
+    width: 150px;
+    height: 160px;
+    text-align: center;
+    border-radius: 8px;
+    background-color: #b0ff94;
+    border: none;
+}
+.choose{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+.faqs{
+    margin: 50px;
+}
+.footer1 p{
+line-height: 5px;
+margin-left: 10px;
+}
+.footer1 li{
+   margin-bottom: 5px;
+}
+.footer1 ul li{
+    list-style-type: none;
+}
+.footer1  i{
+    color: #6bb33f;
+    font-size: 20px;
+    padding-top: 6px;
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+    background-color:black;
+    color: white;
+    padding-top: 20px;
+}
+@media(max-width:600px){
+    .footer{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+.footer2{
+    margin-left: 30px;
+}
+.banner1{
+    text-align: center;
+    padding-top: 130px;
+    color: white;
+}
+.boxes{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+    text-align: center;
+}
+.banner2 h4{
+    color: white;
+    margin-left: 60px;
+     font-size: 35px;
+}
+.banner2inside{
+    padding-top: 150px;
+    font-size: 35px;
+}
+.clear{
+    width: 280px;
+    background-color: #6bb33f;
+}
+.section5{
+    display: flex;
+    gap: 20px;
+}
+@media(max-width:600px){
+    .section5{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+.clear h6{
+    margin-left: 200px;
+}
+.clear ul li{
+    list-style-type: square;
+}
+.clear button{
+    width: 130px;
+    border-radius: 9px;
+    background-color: black;
+    margin-bottom: 20px;
+    margin-left: 15px;
+}
+.clear button a{
+    color: white;
+    text-decoration: none;
+}
+.clear h5{
+    margin-left: 12px;
+}
+.acnebox{
+    display: flex;
+    gap: 300px;
+    text-align: center;
+    border: 2px solid;
+    margin-top: 30px;
+}
+@media(max-width:600px){
+    .acnebox{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+.banner3{
+    text-align: center;
+    color: white;
+    padding-top: 200px;
+   
+}
+.banner3 h2{
+    font-size: 40px;
+}
+.quality{
+    display: flex;
+    gap: 10px;
+}
+.quality button{
+    height: 30px;
+    text-align: center;
+    width: 80px;
+    border-radius: 8px;
+}
+.care i{
+    position: relative;
+    left: 150px;
+    bottom: 35px;
+}
+.care{
+    background-color: #6bb33f;
+    width: 200px;
+    border-radius: 8px;
+    margin: 20px;
+    height: 300px;
+}
+.care img{
+    padding-top: 20px;
+    border-radius: 7px;
+}
+.care h6{
+    margin-left: 20px;
+}
+.care p{
+    margin-left: 20px;
+}
+.buybutton{
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    width: 120px;
+    margin-left: 40px;
+}
+.carebox{
+    display: flex;
+    justify-content: space-evenly;
+}
+@media(max-width:600px){
+    .carebox{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+.banner3 h4{
+   font-size: 50px;
+   color: black;
+}
+.section6{
+    border: 2px solid;
+    margin: 50px;
+}
+.email{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.form{
+  margin-left: 550px;
+}
+.form input{
+    width: 400px;
+    height: 40px;
+}
+.loginbutton{
+    width: 200px;
+    height: 30px;
+   margin-left: 90px;
+   margin-top: 20px;
+   background-color: black;
+   border-radius: 8px;
+   color: white;
+   margin-bottom: 20px;
+}
+.form p{
+    margin-left: 110px;
+}
+.loginbutton a{
+    text-decoration: none;
+    color: white;
+}
+.acco{
+    margin-left: 350px;
+}
+@media(max-width:600px){
+    .form{
+        margin: 20px;
+    }
+    .acco{
+        margin: 20px;
+    }
+}
